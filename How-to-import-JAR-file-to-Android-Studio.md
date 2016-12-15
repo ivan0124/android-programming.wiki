@@ -6,3 +6,6 @@ Step2: press `Add as Library` in Android Studio
 
 Step3: check the `build.gradle` file
 ![result link](https://github.com/ivan0124/android-programming/blob/master/images/android_20161215_4.png)
+
+Step4: import jar files
+![result link](https://github.com/ivan0124/android-programming/blob/master/images/android_20161215_5.png)
