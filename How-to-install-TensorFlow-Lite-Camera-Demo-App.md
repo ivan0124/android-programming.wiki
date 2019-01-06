@@ -19,7 +19,7 @@ Step6: **Build APK**
 * `bazel build --cxxopt=--std=c++11 //tensorflow/lite/java/demo/app/src/main:TfLiteCameraDemo --config=android_arm64 --cpu=arm64-v8a --fat_apk_cpu=arm64-v8a`
 
 Step7: **Install APK**
-* `adb install -r bazel-bin/tensorflow/contrib/lite/java/demo/app/src/main/TfLiteCameraDemo.apk`
+* `adb install -r bazel-bin/tensorflow/lite/java/demo/app/src/main/TfLiteCameraDemo.apk`
 
 Step8: **Run APK**
 
