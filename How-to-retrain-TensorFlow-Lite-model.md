@@ -17,4 +17,4 @@ Step4:
 * `$ chmod a+x ./retrain.py`
 
 Step5:
-* `$ python retrain.py --image_dir ~/flower_photos`
+* `$ python retrain.py --image_dir ./flower_photos`
