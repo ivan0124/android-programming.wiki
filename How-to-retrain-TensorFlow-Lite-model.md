@@ -1,7 +1,20 @@
 Step1: **Prerequisites**
 * `$ pip install "tensorflow>=1.7.0"`
 * `$ pip install tensorflow-hub`
+* `$sudo apt install python-pip`
+* `$pip install numpy`
 
 Step2:
 * `$ git clone https://github.com/googlecodelabs/tensorflow-for-poets-2`
 * `$cd tensorflow-for-poets-2`
+
+Step3:
+* `$ curl -LO http://download.tensorflow.org/example_images/flower_photos.tgz`
+* `$ tar xzf flower_photos.tgz`
+
+Step4:
+* `$ curl -LO https://github.com/tensorflow/hub/raw/master/examples/image_retraining/retrain.py`
+* `$ chmod a+x ./retrain.py`
+
+Step5:
+* `$ python retrain.py --image_dir ~/flower_photos`
