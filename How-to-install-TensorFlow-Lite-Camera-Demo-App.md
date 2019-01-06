@@ -22,4 +22,5 @@ Step7: Install APK
 * `adb install -r bazel-bin/tensorflow/contrib/lite/java/demo/app/src/main/TfLiteCameraDemo.apk`
 
 Step8: Run APK
+
 ![result link](https://github.com/ivan0124/android-programming/blob/master/images/20190106_TF_4.png)
