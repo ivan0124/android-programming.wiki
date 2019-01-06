@@ -8,11 +8,11 @@ Step3: **Install Bazel**
 * [[How to installing Bazel on Ubuntu 16.04]]
 
 Step4: **Download** "TensorFlow Lite Camera Demo App"
-* `git clone https://github.com/ivan0124/tensorflow.git`
-* `cd tensorflow`
+* `$git clone https://github.com/ivan0124/tensorflow.git`
+* `$cd tensorflow`
 
 Step5: **Setup build environment**
-* `./configure`
+* `$./configure`
 ![result link](https://github.com/ivan0124/android-programming/blob/master/images/20190601_TF_3.png)
 
 Step6: Build APK
