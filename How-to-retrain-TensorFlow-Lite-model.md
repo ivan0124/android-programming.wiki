@@ -19,6 +19,6 @@ Step4:
 Step5:
 * `$ python retrain.py --image_dir ./flower_photos`
 
-Step5-1:
+Step5-1: Training with a different module is easy: Just pass the --tfhub_module flag with the module URL, for example:
 * `python retrain.py --image_dir ./flower_photos \
     --tfhub_module https://tfhub.dev/google/imagenet/mobilenet_v2_100_224/feature_vector/`
