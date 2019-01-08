@@ -12,11 +12,20 @@ Step3:
 * `$ curl -LO http://download.tensorflow.org/example_images/flower_photos.tgz`
 * `$ tar xzf flower_photos.tgz`
 
-Step4: Tetrain mobilnet_1.0_224 model
+Step4: Tetrain **mobilnet_1.0_224** model
 * `$ python -m scripts.retrain --image_dir ../flower_photos --output_graph=tf_files/a.pb --output_labels=tf_files/a.txt --architecture=mobilenet_1.0_224`
 
-Step5:
-* `$ python retrain.py --image_dir ./flower_photos`
+Step5: convert model to *.tflite
+* `tflite_convert \
+--graph_def_file=./tf_files/a.pb \
+--output_file=./tf_files/a.tflite \
+--input_format=TENSORFLOW_GRAPHDEF \
+--output_format=TFLITE \
+--input_shape=1,${IMAGE_SIZE},${IMAGE_SIZE},3 \
+--input_array=input \
+--output_array=final_result \
+--inference_type=FLOAT \
+--input_data_type=FLOAT`
 
 Step5-1: Training with a different module is easy: Just pass the **--tfhub_module** flag with the module URL, for example:
 * `python retrain.py --image_dir ./flower_photos \
