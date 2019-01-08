@@ -12,9 +12,8 @@ Step3:
 * `$ curl -LO http://download.tensorflow.org/example_images/flower_photos.tgz`
 * `$ tar xzf flower_photos.tgz`
 
-Step4:
-* `$ curl -LO https://github.com/tensorflow/hub/raw/master/examples/image_retraining/retrain.py`
-* `$ chmod a+x ./retrain.py`
+Step4: Tetrain mobilnet_1.0_224 model
+* `$ python -m scripts.retrain --image_dir ../flower_photos --output_graph=tf_files/a.pb --output_labels=tf_files/a.txt --architecture=mobilenet_1.0_224`
 
 Step5:
 * `$ python retrain.py --image_dir ./flower_photos`
