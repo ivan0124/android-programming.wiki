@@ -12,10 +12,10 @@ Step3:
 * `$ curl -LO http://download.tensorflow.org/example_images/flower_photos.tgz`
 * `$ tar xzf flower_photos.tgz`
 
-Step4: Tetrain **mobilnet_1.0_224** model
+Step4: Tetrain **mobilnet_1.0_224** model, output file is **a.bp**
 * `$ python -m scripts.retrain --image_dir ../flower_photos --output_graph=tf_files/a.pb --output_labels=tf_files/a.txt --architecture=mobilenet_1.0_224`
 
-Step5: convert model to *.tflite
+Step5: convert **a.pb** to **a.tflite**, IMAGE_SIZE=224
 * `tflite_convert \
 --graph_def_file=./tf_files/a.pb \
 --output_file=./tf_files/a.tflite \
