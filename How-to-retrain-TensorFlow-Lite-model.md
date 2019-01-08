@@ -26,7 +26,3 @@ Step5: convert **a.pb** to **a.tflite**, IMAGE_SIZE=224
 --output_array=final_result \
 --inference_type=FLOAT \
 --input_data_type=FLOAT`
-
-Step5-1: Training with a different module is easy: Just pass the **--tfhub_module** flag with the module URL, for example:
-* `python retrain.py --image_dir ./flower_photos \
-    --tfhub_module https://tfhub.dev/google/imagenet/mobilenet_v2_100_224/feature_vector/`
