@@ -35,3 +35,5 @@ Step5: convert **a.pb** to **a.tflite**, IMAGE_SIZE=224
 `--inference_type=FLOAT \`
 
 `--input_data_type=FLOAT`
+
+Reference: https://tw.saowen.com/a/cc733deed159a5e52dbb3b2ef80331d78a016d6bfb57f7ca9508d198a79d5290
