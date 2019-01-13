@@ -1,4 +1,4 @@
-Step1: **Prerequisites**
+Step1: **Prerequisites** (Ubuntu 16.04)
 * `$ pip install "tensorflow>=1.7.0"`
 * `$ pip install tensorflow-hub`
 * `$sudo apt install python-pip`
