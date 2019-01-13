@@ -27,7 +27,7 @@ Step9: **Build APK Success**
 ![result link](https://github.com/ivan0124/android-programming/blob/master/images/20190113_AD_8.png)
 
 Step9: **Install APK Success**
-* `adb install -r app-debug.apk`
+* `$ adb install -r app-debug.apk`
 ![result link](https://github.com/ivan0124/android-programming/blob/master/images/20190113_AD_9.png)
 
 Step8: **Run APK**
