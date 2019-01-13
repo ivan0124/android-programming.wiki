@@ -12,15 +12,15 @@ Step3: **Prepare data for training**
 * `$ curl -LO http://download.tensorflow.org/example_images/flower_photos.tgz`
 * `$ tar xzf flower_photos.tgz`
 
-Step4: entenr `script` folder, Retrain **mobilnet_1.0_224** model, output file is **a.bp**
-* `$ python retrain.py --image_dir ./flower_photos --output_graph=../tf_files/a.pb --output_labels=../tf_files/a.txt --architecture=mobilenet_1.0_224 --bottleneck_dir=../tf_files/bottleneck`
+Step4: entenr `script` folder, Retrain **mobilnet_1.0_224** model, output file is **retrain_model.bp**
+* `$ python retrain.py --image_dir ./flower_photos --output_graph=../tf_files/retrain_model.pb --output_labels=../tf_files/labels_mobilenet_quant_v1_224.txt --architecture=mobilenet_1.0_224 --bottleneck_dir=../tf_files/bottleneck`
 
-Step5: Convert **a.pb** to **a.tflite**, IMAGE_SIZE=224
+Step5: Convert **retrain_model.pb** to **retrain_model.tflite**, IMAGE_SIZE=224
 * `$ tflite_convert \`
 
-`--graph_def_file=./tf_files/a.pb \`
+`--graph_def_file=./tf_files/retrain_model.pb \`
 
-`--output_file=./tf_files/a.tflite \`
+`--output_file=./tf_files/retrain_model.tflite \`
 
 `--input_format=TENSORFLOW_GRAPHDEF \`
 
