@@ -14,7 +14,10 @@ Step3: **Prepare data for training**
 Step4: Retrain **mobilenet** model with **flower_photos** data
 * Run the script `retrain_flower_data.sh`
 
-Step5: Get the retrained TensorFlow Lite model and label
+Step5: Get the retrained **model** and **label** files
 ![result link](https://github.com/ivan0124/android-programming/blob/master/images/TF_20190113_1.png)
+
+Step6: Add your retrained **model** and **label** files to Android App
+![result link](https://github.com/ivan0124/android-programming/blob/master/images/TF_20190113_2.png)
 
 Reference: https://tw.saowen.com/a/cc733deed159a5e52dbb3b2ef80331d78a016d6bfb57f7ca9508d198a79d5290
