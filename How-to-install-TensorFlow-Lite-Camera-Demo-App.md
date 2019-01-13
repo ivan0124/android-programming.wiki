@@ -11,6 +11,12 @@ Step4: **Download** "TensorFlow Lite Camera Demo App"
 * `$git clone https://github.com/ivan0124/tensorflow.git`
 * `$cd tensorflow`
 
+Step5:Launch Android Studio and **select Demo App**
+![result link](https://github.com/ivan0124/android-programming/blob/master/images/20190113_AD_1.png)
+
+Step6:Select on file and **build Bundle**
+![result link](https://github.com/ivan0124/android-programming/blob/master/images/20190113_AD_10.png)
+
 Step5: **Setup build environment**
 * `$./configure`
 ![result link](https://github.com/ivan0124/android-programming/blob/master/images/20190601_TF_3.png)
