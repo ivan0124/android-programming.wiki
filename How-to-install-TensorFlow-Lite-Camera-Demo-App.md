@@ -15,7 +15,7 @@ Step5:Launch Android Studio and **select Demo App**
 ![result link](https://github.com/ivan0124/android-programming/blob/master/images/20190113_AD_1.png)
 
 Step6:Select on file and **build Bundle**
-![result link](https://github.com/ivan0124/android-programming/blob/master/images/20190113_AD_10.png)
+![result link](https://github.com/ivan0124/android-programming/blob/master/images/20190113_AD_2.png)
 
 Step5: **Setup build environment**
 * `$./configure`
