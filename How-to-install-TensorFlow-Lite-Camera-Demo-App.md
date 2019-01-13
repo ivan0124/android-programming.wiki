@@ -23,6 +23,9 @@ Step7: **Build Bundle Success**
 Step8: **Build APK**
 ![result link](https://github.com/ivan0124/android-programming/blob/master/images/20190113_AD_6.png)
 
+Step9: **Build APK Success**
+![result link](https://github.com/ivan0124/android-programming/blob/master/images/20190113_AD_7.png)
+
 Step9: **Install APK Success**
 * `adb install -r bazel-bin/tensorflow/lite/java/demo/app/src/main/TfLiteCameraDemo.apk`
 
