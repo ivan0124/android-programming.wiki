@@ -13,7 +13,7 @@ Step3: **Prepare data for training**
 * `$ tar xzf flower_photos.tgz`
 
 Step4: entenr `script` folder, Retrain **mobilnet_1.0_224** model, output file is **a.bp**
-* `$ python retrain.py --image_dir ./flower_photos --output_graph=../tf_files/a.pb --output_labels=../tf_files/a.txt --architecture=mobilenet_1.0_224 --bottleneck_dir=..tf_files/`
+* `$ python retrain.py --image_dir ./flower_photos --output_graph=../tf_files/a.pb --output_labels=../tf_files/a.txt --architecture=mobilenet_1.0_224 --bottleneck_dir=../tf_files/bottleneck`
 
 Step5: Convert **a.pb** to **a.tflite**, IMAGE_SIZE=224
 * `$ tflite_convert \`
