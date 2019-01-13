@@ -17,13 +17,13 @@ Step5:Launch Android Studio and **select Demo App**
 Step6:Select on file and **build Bundle** ([[Build Bundle Trouble Shooting]])
 ![result link](https://github.com/ivan0124/android-programming/blob/master/images/20190113_AD_2.png)
 
-Step7: Build Bundle Success
+Step7: **Build Bundle Success**
 ![result link](https://github.com/ivan0124/android-programming/blob/master/images/20190113_AD_5.png)
 
-Step6: **Build APK**
-* `bazel build --cxxopt=--std=c++11 //tensorflow/lite/java/demo/app/src/main:TfLiteCameraDemo --config=android_arm64 --cpu=arm64-v8a --fat_apk_cpu=arm64-v8a`
+Step8: **Build APK**
+![result link](https://github.com/ivan0124/android-programming/blob/master/images/20190113_AD_6.png)
 
-Step7: **Install APK**
+Step9: **Install APK Success**
 * `adb install -r bazel-bin/tensorflow/lite/java/demo/app/src/main/TfLiteCameraDemo.apk`
 
 Step8: **Run APK**
