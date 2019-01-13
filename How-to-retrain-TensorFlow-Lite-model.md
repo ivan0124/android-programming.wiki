@@ -5,35 +5,15 @@ Step1: **Prerequisites** (Ubuntu 16.04)
 * `$pip install numpy`
 
 Step2:
-* `$ git clone https://github.com/googlecodelabs/tensorflow-for-poets-2`
-* `$cd tensorflow-for-poets-2`
+* `$ git clone https://github.com/ivan0124/tensorflow-for-poets-2.git`
+* `$cd ./tensorflow-for-poets-2/scripts`
 
 Step3: **Prepare data for training**
-* `$ curl -LO http://download.tensorflow.org/example_images/flower_photos.tgz`
-* `$ tar xzf flower_photos.tgz`
+* the retrain data are in the **flower_photos** folder
 
-Step4: entenr `script` folder, Retrain **mobilnet_1.0_224** model, output file is **retrain_model.bp**
-* `$ python retrain.py --image_dir ./flower_photos --output_graph=../tf_files/retrain_model.pb --output_labels=../tf_files/labels_mobilenet_v1_224_retrain.txt --architecture=mobilenet_1.0_224 --bottleneck_dir=../tf_files/bottleneck`
+Step4: Retrain **mobilenet** model with **flower_photos** data
+* Run the script `retrain_flower_data.sh`
 
-Step5: Convert **retrain_model.pb** to **retrain_model.tflite**, IMAGE_SIZE=224
-* `$ tflite_convert \`
-
-`--graph_def_file=./tf_files/retrain_model.pb \`
-
-`--output_file=./tf_files/retrain_model.tflite \`
-
-`--input_format=TENSORFLOW_GRAPHDEF \`
-
-`--output_format=TFLITE \`
-
-`--input_shape=1,${IMAGE_SIZE},${IMAGE_SIZE},3 \`
-
-`--input_array=input \`
-
-`--output_array=final_result \`
-
-`--inference_type=FLOAT \`
-
-`--input_data_type=FLOAT`
+Step5: Get the retrained model and label
 
 Reference: https://tw.saowen.com/a/cc733deed159a5e52dbb3b2ef80331d78a016d6bfb57f7ca9508d198a79d5290
