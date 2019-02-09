@@ -10,6 +10,8 @@ Step2:
 
 Step3: **Prepare data for training**
 * the retrain data are in the **flower_photos** folder
+or generate your own data 
+* [[How to use ffmpeg generating image data]]
 
 Step4: Retrain **mobilenet** model with **flower_photos** data
 * Run the script `retrain_flower_data.sh`
